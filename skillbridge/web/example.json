@@ -1,0 +1,8 @@
+{
+  "resume": "Mira Sen\nComputer Science student · Third year\n\nPROJECTS\nBuilt a Python expense tracker with Flask and SQLite.\nDesigned REST APIs for filtering transactions by month.\nUsed SQL joins to generate spending summaries.\nWrote unit tests for date and currency validation.\nBuilt a responsive dashboard in HTML, CSS and JavaScript.\nCreated a Pandas notebook for cleaning transaction data.\n\nCOURSEWORK\nImplemented data structures and algorithms in C++.\nUsed Git for version control in a four-person team.",
+  "jobs": [
+    {"title": "Backend Developer Intern", "description": "Required skills:\nBuild services in Python using Flask or Django.\nDesign REST APIs and use SQL for reporting.\nUse Git and write unit tests for new endpoints.\nPackage services with Docker.\nDesign tables in PostgreSQL.\nDemonstrate knowledge of data structures and algorithms.\nPreferred qualifications:\nFamiliarity with Redis for caching.\nExposure to CI/CD pipelines.\nExperience with JavaScript."},
+    {"title": "Frontend Developer Intern", "description": "Requirements:\nBuild accessible interfaces with HTML, CSS, JavaScript and React.\nConnect to REST APIs and contribute using Git.\nYou should know TypeScript and unit testing.\nNice to have:\nDocker and CI/CD would be a plus."},
+    {"title": "Data Analyst Intern", "description": "Required:\nClean datasets with Python and Pandas.\nBuild SQL queries in PostgreSQL.\nReport findings in Excel and Power BI.\nAn understanding of statistics is essential.\nPreferred:\nExperience with Git and Matplotlib."}
+  ]
+}

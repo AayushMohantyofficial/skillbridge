@@ -1,0 +1,100 @@
+Python|python3,py language|4|Build a command-line CSV cleaner and test three malformed inputs.
+Java|java se,java ee|6|Build a typed expense ledger with file storage and a test for invalid transactions.
+JavaScript|js,ecmascript,vanilla js|5|Make a searchable list with debounced input, loading states and retry.
+TypeScript|ts,typescript language|5|Convert a small JavaScript client to strict types and validate an API response.
+C++|cpp,c plus plus|6|Implement an LRU cache and benchmark hits and misses.
+C#|c sharp,csharp|5|Build a typed library catalogue with LINQ queries and tests.
+C|c language,c programming|5|Write a resizable array and test the empty and full cases.
+Go|golang|5|Build a concurrent file indexer with a fixed worker limit.
+Rust||7|Build a log parser with explicit error types and streaming input.
+Kotlin||5|Write a small offline notes app with search.
+Swift||5|Create a habit tracker with typed data and local persistence.
+PHP||5|Build a form handler with validation and a database-backed list.
+Ruby||4|Write a command-line formatter with tests for invalid input.
+Bash|shell scripting,shell scripts|3|Write a backup script that verifies files and handles spaces in paths.
+Linux|gnu/linux|4|Run a local service and document how to inspect its logs and restart it.
+SQL|structured query language|5|Join orders and customers, rank monthly revenue and check the query plan.
+PostgreSQL|postgres,psql|6|Design an inventory schema and compare query plans before and after indexing.
+MySQL||4|Build a library schema with constraints and test a transaction rollback.
+SQLite|sqlite3|3|Add persistent bookmarks and test uniqueness constraints.
+MongoDB|mongo|4|Model product reviews and aggregate the most reviewed products.
+Redis||4|Cache repeated API calls with an expiry and measure cache hits.
+NoSQL|non-relational databases|4|Model a document store around three queries and explain trade-offs.
+HTML|html5|2|Build a semantic registration form with keyboard navigation.
+CSS|css3|3|Reproduce a responsive product grid at three screen widths.
+React|react.js,reactjs|6|Build a filterable catalogue with reusable components and a loading state.
+Next.js|nextjs,next js|6|Build a server-rendered catalogue with product detail routes.
+Vue.js|vue,vuejs|5|Create a searchable component with props, events and tests.
+Angular|angularjs|6|Build a routed task board with typed forms and a service.
+Tailwind CSS|tailwind,tailwindcss|3|Build a responsive checkout form with validation states.
+Node.js|nodejs,node js|5|Build a JSON service with streaming file reads and error handling.
+Express.js|expressjs,express js|4|Build a small API with request validation middleware.
+Django||6|Build a booking app with migrations, models and admin views.
+Flask||4|Create a JSON endpoint with validation and a test client.
+FastAPI|fast api|4|Build a typed notes API and test validation failures.
+Spring Boot|springboot|6|Build a REST controller with persistence and integration tests.
+Spring|spring framework|5|Use dependency injection to swap a storage adapter in a test.
+.NET|dotnet,asp.net,.net core|6|Create a minimal API with dependency injection and a test project.
+REST APIs|rest,restful,rest api,restful api,restful apis,rest services,restful services|4|Design a paginated endpoint with validation and consistent error responses.
+APIs|api,api development|3|Document and test one endpoint with a success case and two errors.
+GraphQL||5|Create a catalogue schema and add a paginated query.
+Microservices|microservice|6|Split a small app into two services and handle a lost connection.
+System design|system architecture|5|Draw a URL shortener architecture and estimate read and write load.
+Data structures|data structure|4|Implement a hash table and benchmark lookups on increasing input sizes.
+Algorithms|algorithm|4|Compare two sorting approaches with correctness tests and timings.
+DSA|data structures and algorithms,data structures & algorithms|6|Build a shortest-path visualizer and test disconnected graphs.
+OOP|object oriented programming,object-oriented programming,object oriented design|4|Refactor an expense tracker with a storage interface and two implementations.
+Git|version control with git|2|Create two feature branches, resolve a conflict and explain the merge.
+GitHub|github.com|2|Open a small pull request with a useful description and review checklist.
+GitHub Actions||3|Automate tests on each pull request and demonstrate a failing check.
+CI/CD|ci cd,cicd,continuous integration,continuous delivery,continuous deployment,ci pipelines|4|Create a pipeline that runs tests and packages a release artifact.
+Docker|dockerfile,docker compose,containerization,containerisation|4|Containerize a Python API with a health check and a reproducible start command.
+Kubernetes|k8s|6|Deploy two local replicas and document a rolling update and rollback.
+AWS|amazon web services|6|Design a static site with S3 and CloudFront and diagram access permissions.
+Azure|microsoft azure|6|Design a small service with managed identity and document its deployment steps.
+Google Cloud|gcp,google cloud platform|6|Model a Cloud Run deployment and estimate its usage costs.
+Terraform||5|Provision local resources and compare plan output after a change.
+Jenkins||4|Run a local pipeline with separate test and packaging stages.
+Kafka|apache kafka|6|Stream sample order events and demonstrate a consumer restart.
+RabbitMQ||5|Create a producer and worker with acknowledgements and retry handling.
+Unit testing|unit tests,unit test,unit-testing|3|Test valid, invalid and boundary inputs for a parser.
+Testing|software testing,automated testing,test automation|4|Write a test matrix and automate five high-priority cases.
+Pytest|py.test|3|Write parametrized tests and a fixture for a small API.
+JUnit|junit5|3|Write parameterized tests and document one regression case.
+Jest||3|Test filter behavior, errors and asynchronous state changes.
+Playwright||4|Test a form in two browsers and capture a failed assertion.
+Selenium||4|Automate a local sample checkout and test form errors.
+Pandas||4|Clean duplicate records and produce a grouped sales report.
+NumPy||3|Compare vectorized and loop-based transformations for correctness and time.
+Matplotlib||3|Plot distributions before and after cleaning a dataset.
+Power BI|powerbi|5|Build a sales dashboard with drill-down and a documented data model.
+Tableau||5|Create a retention dashboard with a cohort filter.
+Excel|microsoft excel|3|Build a pivot report and reconcile it to raw data totals.
+Data analysis|data analytics|4|Answer three questions from a public dataset and document assumptions.
+Data visualization|data visualisation|3|Compare two chart designs and explain which conveys the trend better.
+Machine learning|ml|6|Train a baseline classifier, split data before fitting and report errors.
+Deep learning||6|Compare a neural classifier to a linear baseline and inspect errors.
+NLP|natural language processing|5|Train a small text classifier and report held-out precision and recall.
+Scikit-learn|sklearn,scikit learn|4|Create a preprocessing pipeline and compare cross-validation scores.
+PyTorch||6|Train a tiny image classifier and plot training and validation loss.
+TensorFlow||6|Train a small classifier and save a reproducible inference example.
+LLMs|llm,large language models,large language model|5|Evaluate a small local model on ten fixed questions and label failures.
+RAG|retrieval augmented generation,retrieval-augmented generation|6|Retrieve document excerpts and evaluate recall for ten questions.
+Spark|pyspark,apache spark|6|Compare partition strategies on a local aggregation task.
+Airflow|apache airflow|5|Schedule a three-step data pipeline and test retries.
+ETL|data pipelines|4|Extract a CSV, validate rows and load valid records into a database.
+Statistics|statistical analysis|4|Estimate a confidence interval and explain its assumptions.
+Figma||3|Prototype an accessible sign-up flow with input and error states.
+Accessibility|wcag,a11y,web accessibility|3|Audit a form with keyboard-only navigation and fix focus order.
+React Native||6|Build a mobile reading list that works offline.
+Flutter||6|Create a small app with two screens and persistent preferences.
+Android|android development|6|Build a local notes screen with a search bar and offline storage.
+Agile|scrum|2|Plan a short sprint with acceptance criteria and write a retrospective.
+Communication|communication skills,technical writing|2|Write a one-page technical decision record and present the trade-offs.
+Teamwork|team collaboration,collaboration|2|Pair on a small feature and document how feedback changed the design.
+Problem solving|problem-solving|3|Explain a bug reproduction, diagnosis, fix and regression test.
+OAuth|oauth2,oauth 2.0|4|Diagram an authorization flow and test denied permissions with a mock service.
+WebSockets|websocket|4|Build a local live status feed and handle reconnects.
+Firebase||4|Build a notes demo with the local emulator and test access rules.
+Vite||2|Bundle a small frontend and compare development and production builds.
+Redux|redux toolkit|4|Model a shopping cart and test each state transition.
