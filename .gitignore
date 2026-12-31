@@ -1,0 +1,13 @@
+.venv/
+offline/
+__pycache__/
+*.py[cod]
+*.whl
+.env*
+.DS_Store
+*.pdf
+*.docx
+private/
+skillbridge-report*
+*.log
+.coverage
